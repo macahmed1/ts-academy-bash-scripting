@@ -1,0 +1,9 @@
+#!/bin/bash
+user=$(whoami)
+directory=$(pwd)
+today=$(date)
+
+echo "Current User: $user"
+echo "Current Directory: $directory"
+echo "Today: $today"
+
